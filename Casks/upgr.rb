@@ -1,6 +1,6 @@
 cask "upgr" do
-  version "0.2.0"
-  sha256 "26d4a111fd2aadc0aeaf8dff9b9471b4e93dec5b9994f4223a9f8e782d2cb210"
+  version "0.2.1"
+  sha256 "828ec2d97f66913cfa223a80bead8b74d917550e1ba6673f89c6e59dbc4aa1c0"
 
   url "https://github.com/dhopcs/upgr/releases/download/v#{version}/upgr-universal-apple-darwin.dmg"
   name "upgr"
