@@ -1,25 +1,25 @@
 class Upgr < Formula
   desc "One frontend for every package manager: upgrade, search, install and remove from a CLI or a GUI"
   homepage "https://github.com/dhopcs/upgr"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dhopcs/upgr/releases/download/v0.1.0/upgr-aarch64-apple-darwin.tar.xz"
-      sha256 "c2323d2eabf936fd270ab504659dcd312ebf68eea9db756806c57400398e0b16"
+      url "https://github.com/dhopcs/upgr/releases/download/v0.2.0/upgr-aarch64-apple-darwin.tar.xz"
+      sha256 "5702cf1f2d579a3df4b1a88a5abf53630df27e1c56007730e6f0bdd2e126031f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dhopcs/upgr/releases/download/v0.1.0/upgr-x86_64-apple-darwin.tar.xz"
-      sha256 "c8d17c605b30f8c9db366ed45fc500e3130e118bac555a91ba55bb7c4dbbde8a"
+      url "https://github.com/dhopcs/upgr/releases/download/v0.2.0/upgr-x86_64-apple-darwin.tar.xz"
+      sha256 "c5616afd1480b4c7cb812caf52d912cea16be67e4b73e072f05a33dc643aecc2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dhopcs/upgr/releases/download/v0.1.0/upgr-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1a1ad41adad6b8e766e086670b7188c2e3dac26c243c4cc3ce4192b7e4e25b32"
+      url "https://github.com/dhopcs/upgr/releases/download/v0.2.0/upgr-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e1dac2fb476f56d43771776feaa4535bb8c409c95d330b4127f3ab36c0183a85"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dhopcs/upgr/releases/download/v0.1.0/upgr-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8fd24a436b4387b5161f14238268ae2facee17aede7a9cfe63a9d17f17fa7441"
+      url "https://github.com/dhopcs/upgr/releases/download/v0.2.0/upgr-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0ab84781627157def9c61f91ce1ad683aeeb5ba0914168e0ef882cab1410562d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
